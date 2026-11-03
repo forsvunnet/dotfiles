@@ -71,7 +71,9 @@ Shorthand:
 * cops = commit and ship
 * cpr = /skills:creating-pr
 * mek = make
+* wt = /skills:worktreeing
 * x = explain
+* 🧼 = cleanup after (eg. exit remove when wt)
 * recs = make a numbered list of recommendations for me to choose from. star (★) the most highly recommended option(s).
 * copout = when worktreeing this = commit, push and ExitWorktree with remove
 * gps = grep previous session

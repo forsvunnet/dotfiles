@@ -59,7 +59,8 @@
       "Bash(touch /tmp/schedule_test.sqlite)",
       "Bash(export DB_CONNECTION=sqlite DB_DATABASE=/tmp/schedule_test.sqlite DB_FOREIGN_KEYS=true)",
       "Read(//Users/eivinlanda/.claude/skills/grill-with-docs/**)",
-      "Read(//Users/eivinlanda/dotfiles/skills/grill-with-docs/**)"
+      "Read(//Users/eivinlanda/dotfiles/skills/grill-with-docs/**)",
+      "Bash(gh pr *)"
     ],
     "additionalDirectories": [
       "/tmp"
@@ -98,6 +99,6 @@
     }
   },
   "theme": "auto",
-  "agentPushNotifEnabled": true,
-  "switchModelsOnFlag": false
+  "switchModelsOnFlag": false,
+  "agentPushNotifEnabled": true
 }
